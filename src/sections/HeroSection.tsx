@@ -1,0 +1,57 @@
+import { LandingCtaButton } from "@/components/LandingCtaButton"
+import { PageContainer } from "@/components/PageContainer"
+import { SocialProof } from "@/components/SocialProof"
+import { VideoCard } from "@/components/VideoCard"
+import { LANDING_YOUTUBE } from "@/lib/landing-data"
+
+export function HeroSection() {
+  return (
+    <section
+      id="inicio"
+      aria-labelledby="hero-heading"
+      className="bg-gradient-to-b from-white via-white to-landing-surface/50 pb-24 pt-14 sm:pb-28 sm:pt-16 lg:pb-32 lg:pt-20"
+    >
+      <PageContainer className="flex flex-col items-center text-center">
+        <h1
+          id="hero-heading"
+          className="max-w-4xl text-pretty font-manrope text-3xl font-extrabold leading-[1.2] tracking-tight text-landing-navy sm:text-4xl md:text-5xl lg:text-[2.75rem] lg:leading-[1.15]"
+        >
+          Você não fala inglês porque aprendeu do jeito errado{" "}
+          <span className="text-landing-orange">
+            — destrave de vez em até 90 dias
+          </span>
+        </h1>
+
+        <p className="mx-auto mt-8 max-w-2xl text-pretty font-manrope text-base font-medium leading-relaxed text-landing-navy/90 sm:mt-10 sm:text-lg">
+          Um método prático e direto, focado em conversação real, feito pra quem
+          entende inglês mas trava na hora de falar
+        </p>
+
+        <div className="mt-10 flex w-full max-w-lg flex-col items-center gap-3 sm:mt-12">
+          <LandingCtaButton href="#oferta">
+            Quero destravar meu inglês
+          </LandingCtaButton>
+          <p className="font-manrope text-xs text-muted-foreground sm:text-sm">
+            Pagamento seguro · acesso imediato · 7 dias de garantia
+          </p>
+        </div>
+
+        <SocialProof
+          className="mt-8 w-full max-w-lg sm:mt-10"
+          headline="+1.000 alunos já destravaram o inglês"
+        />
+
+        <div className="mt-12 w-full max-w-3xl space-y-3 sm:mt-14">
+          <h2 className="text-center font-manrope text-lg font-bold text-landing-navy sm:text-xl">
+            Assista como funciona o método na prática
+          </h2>
+          <VideoCard
+            videoId={LANDING_YOUTUBE.hero}
+            startSeconds={LANDING_YOUTUBE.heroStartSeconds}
+            title="Como funciona o Destravar na prática"
+          />
+        </div>
+      </PageContainer>
+    </section>
+  )
+}
