@@ -6,7 +6,7 @@ export function PricingSection() {
     <section
       id="oferta"
       aria-labelledby="pricing-heading"
-      className="bg-gradient-to-b from-landing-surface via-white to-landing-surface py-24 sm:py-28 lg:py-32"
+      className="bg-gradient-to-b from-landing-surface via-white to-landing-surface py-16 sm:py-24 lg:py-28"
     >
       <PageContainer>
         <h2
@@ -15,7 +15,7 @@ export function PricingSection() {
         >
           Entre agora e comece a destravar hoje
         </h2>
-        <PricingCard ctaHref="#oferta" />
+        <PricingCard />
       </PageContainer>
     </section>
   )

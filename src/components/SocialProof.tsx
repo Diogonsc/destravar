@@ -24,7 +24,7 @@ export function SocialProof({
         {headline}
       </p>
       {subline ? (
-        <p className="mt-1 font-manrope text-sm text-muted-foreground">
+        <p className="mt-1 font-manrope text-sm text-landing-navy/75">
           {subline}
         </p>
       ) : null}

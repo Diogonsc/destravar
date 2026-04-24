@@ -18,13 +18,13 @@ export function Footer() {
             <a
               key={link.label}
               href={link.href}
-              className="font-manrope text-sm text-muted-foreground underline-offset-4 transition hover:text-foreground hover:underline"
+              className="font-manrope text-sm text-landing-navy/75 underline-offset-4 transition duration-200 ease-out hover:text-landing-navy hover:underline"
             >
               {link.label}
             </a>
           ))}
         </nav>
-        <p className="mt-6 text-center text-xs text-muted-foreground">
+        <p className="mt-6 text-center text-xs text-landing-navy/70">
           © {new Date().getFullYear()} Destravar. Todos os direitos reservados.
         </p>
       </PageContainer>

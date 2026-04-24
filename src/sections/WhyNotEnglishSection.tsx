@@ -8,7 +8,7 @@ export function WhyNotEnglishSection() {
   return (
     <section
       aria-labelledby="why-not-heading"
-      className="bg-landing-surface py-24 sm:py-28 lg:py-32"
+      className="bg-landing-surface py-16 sm:py-24 lg:py-28"
     >
       <PageContainer>
         <h2
@@ -25,11 +25,11 @@ export function WhyNotEnglishSection() {
           fala de verdade, de rotina que dure e de alguém te puxar com clareza —
           não falta de inteligência.
         </p>
-        <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 sm:gap-6">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
           {whyNotBarriers.map((item) => (
             <Card
               key={item.title}
-              className="border-landing-navy/10 bg-white py-0 shadow-md transition duration-300 hover:-translate-y-0.5 hover:shadow-lg"
+              className="border-landing-navy/10 bg-white py-0 shadow-md transition duration-200 ease-out hover:-translate-y-0.5 hover:border-landing-navy/20 hover:shadow-lg hover:shadow-landing-navy/10"
             >
               <CardContent className="flex gap-4 p-6 sm:p-7">
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-landing-orange text-white shadow-md shadow-landing-orange/25">

@@ -13,7 +13,7 @@ export function FAQSection() {
   return (
     <section
       aria-labelledby="faq-heading"
-      className="bg-landing-surface py-24 sm:py-28 lg:py-32"
+      className="bg-landing-surface py-16 sm:py-24 lg:py-28"
     >
       <PageContainer className="max-w-3xl">
         <h2
@@ -35,7 +35,7 @@ export function FAQSection() {
             <p className="font-manrope text-base font-bold text-landing-navy">
               7 dias de garantia total
             </p>
-            <p className="mt-1 font-manrope text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p className="mt-1 font-manrope text-sm leading-relaxed text-landing-navy/75 sm:text-base">
               Comprou, entrou, testou. Se não for pra você, você não fica
               preso: seguimos o combinado dentro do prazo legal.
             </p>
@@ -56,7 +56,7 @@ export function FAQSection() {
               <AccordionTrigger className="py-4 font-manrope text-base font-semibold text-landing-navy hover:no-underline sm:text-lg">
                 {item.question}
               </AccordionTrigger>
-              <AccordionContent className="pb-4 font-manrope text-sm leading-relaxed text-muted-foreground sm:text-base">
+              <AccordionContent className="pb-4 font-manrope text-sm leading-relaxed text-landing-navy/75 sm:text-base">
                 {item.answer}
               </AccordionContent>
             </AccordionItem>

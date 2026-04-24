@@ -1,11 +1,12 @@
 import { LandingCtaButton } from "@/components/LandingCtaButton"
 import { PageContainer } from "@/components/PageContainer"
+import { LANDING_CHECKOUT_LINK } from "@/lib/landing-data"
 
 export function CTASection() {
   return (
     <section
       aria-labelledby="final-cta-heading"
-      className="bg-landing-navy py-24 sm:py-28 lg:py-32"
+      className="bg-landing-navy py-16 sm:py-24 lg:py-28"
     >
       <PageContainer className="flex flex-col items-center text-center">
         <h2
@@ -21,7 +22,10 @@ export function CTASection() {
           Acesso na hora, caminho claro e 7 dias pra você ver se encaixa na sua
           vida — sem drama, sem enrolação.
         </p>
-        <LandingCtaButton href="#oferta" className="mt-10 sm:mt-12">
+        <LandingCtaButton
+          {...LANDING_CHECKOUT_LINK}
+          className="mt-10 w-full max-w-none sm:mt-12 sm:max-w-md"
+        >
           Quero parar de travar no inglês
         </LandingCtaButton>
       </PageContainer>

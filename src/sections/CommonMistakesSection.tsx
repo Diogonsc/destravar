@@ -24,7 +24,7 @@ export function CommonMistakesSection() {
   return (
     <section
       aria-labelledby="mistakes-heading"
-      className="bg-white py-24 sm:py-28 lg:py-32"
+      className="bg-white py-16 sm:py-24 lg:py-28"
     >
       <PageContainer>
         <h2
@@ -37,13 +37,13 @@ export function CommonMistakesSection() {
           Se bateu com alguma linha abaixo, você não tá sozinho — a maioria
           passa por isso antes de destravar de verdade.
         </p>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {commonMistakes.map((item) => {
             const Icon = mistakeIcons[item.icon]
             return (
               <Card
                 key={item.title}
-                className="border-landing-navy/10 bg-landing-surface/50 py-0 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:shadow-md"
+                className="border-landing-navy/10 bg-landing-surface/50 py-0 shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:border-landing-navy/20 hover:shadow-md hover:shadow-landing-navy/10"
               >
                 <CardContent className="flex flex-col gap-4 p-6 sm:p-7">
                   <div className="flex size-11 items-center justify-center rounded-xl bg-landing-orange/10 text-landing-orange">

@@ -56,7 +56,7 @@ export function FeatureCard(props: FeatureCardProps) {
     return (
       <Card
         className={cn(
-          "border-white/10 bg-white/6 py-0 text-white shadow-none ring-white/10 transition duration-300 hover:-translate-y-0.5 hover:bg-white/9",
+          "border-white/10 bg-white/6 py-0 text-white shadow-none ring-white/10 transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/9 hover:shadow-lg hover:shadow-black/20",
           props.className
         )}
       >
@@ -68,7 +68,7 @@ export function FeatureCard(props: FeatureCardProps) {
             <h3 className="font-manrope text-base font-semibold leading-snug tracking-tight text-white sm:text-lg">
               {props.title}
             </h3>
-            <p className="text-sm leading-relaxed text-white/80 sm:text-[0.9375rem]">
+            <p className="text-sm leading-relaxed text-white/90 sm:text-[0.9375rem]">
               {props.description}
             </p>
           </div>
@@ -81,7 +81,7 @@ export function FeatureCard(props: FeatureCardProps) {
   return (
     <Card
       className={cn(
-        "border-white/10 bg-white/6 py-0 text-white shadow-none ring-white/10 transition duration-300 hover:-translate-y-0.5 hover:bg-white/9",
+        "border-white/10 bg-white/6 py-0 text-white shadow-none ring-white/10 transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-white/9 hover:shadow-lg hover:shadow-black/20",
         props.className
       )}
     >
@@ -95,7 +95,7 @@ export function FeatureCard(props: FeatureCardProps) {
         <p className="font-manrope text-lg font-bold leading-snug text-white sm:text-xl">
           {props.headline}
         </p>
-        <p className="max-w-[17rem] text-sm leading-relaxed text-white/80 sm:text-[0.9375rem]">
+        <p className="max-w-[17rem] text-sm leading-relaxed text-white/90 sm:text-[0.9375rem]">
           {props.description}
         </p>
       </CardContent>

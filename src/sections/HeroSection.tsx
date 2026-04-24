@@ -2,14 +2,14 @@ import { LandingCtaButton } from "@/components/LandingCtaButton"
 import { PageContainer } from "@/components/PageContainer"
 import { SocialProof } from "@/components/SocialProof"
 import { VideoCard } from "@/components/VideoCard"
-import { LANDING_YOUTUBE } from "@/lib/landing-data"
+import { LANDING_CHECKOUT_LINK, LANDING_YOUTUBE } from "@/lib/landing-data"
 
 export function HeroSection() {
   return (
     <section
       id="inicio"
       aria-labelledby="hero-heading"
-      className="bg-gradient-to-b from-white via-white to-landing-surface/50 pb-24 pt-14 sm:pb-28 sm:pt-16 lg:pb-32 lg:pt-20"
+      className="bg-gradient-to-b from-white via-white to-landing-surface/50 pb-20 pt-12 sm:pb-28 sm:pt-16 lg:pb-32 lg:pt-20"
     >
       <PageContainer className="flex flex-col items-center text-center">
         <h1
@@ -28,10 +28,13 @@ export function HeroSection() {
         </p>
 
         <div className="mt-10 flex w-full max-w-lg flex-col items-center gap-3 sm:mt-12">
-          <LandingCtaButton href="#oferta">
+          <LandingCtaButton
+            {...LANDING_CHECKOUT_LINK}
+            className="max-w-none w-full sm:max-w-md"
+          >
             Quero destravar meu inglês
           </LandingCtaButton>
-          <p className="font-manrope text-xs text-muted-foreground sm:text-sm">
+          <p className="font-manrope text-xs leading-relaxed text-landing-navy/70 sm:text-sm">
             Pagamento seguro · acesso imediato · 7 dias de garantia
           </p>
         </div>
@@ -50,6 +53,10 @@ export function HeroSection() {
             startSeconds={LANDING_YOUTUBE.heroStartSeconds}
             title="Como funciona o Destravar na prática"
           />
+          <p className="hero-vsl-urgency mx-auto max-w-xl text-center font-manrope text-[13px] font-semibold leading-snug text-landing-orange">
+            🔥 Assista até o final — revelamos o método completo nos últimos 3
+            minutos
+          </p>
         </div>
       </PageContainer>
     </section>

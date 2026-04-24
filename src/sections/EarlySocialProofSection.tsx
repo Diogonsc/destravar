@@ -5,7 +5,7 @@ export function EarlySocialProofSection() {
   return (
     <section
       aria-labelledby="early-social-heading"
-      className="border-y border-landing-navy/10 bg-white py-20 sm:py-24 lg:py-28"
+      className="border-y border-landing-navy/10 bg-white py-16 sm:py-20 lg:py-24"
     >
       <PageContainer>
         <h2
@@ -14,7 +14,7 @@ export function EarlySocialProofSection() {
         >
           Quem já entrou, sente na pele a diferença
         </h2>
-        <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 sm:gap-8">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
           {earlyTestimonialQuotes.map((item, index) => (
             <figure
               key={`early-quote-${index}`}
@@ -34,7 +34,7 @@ export function EarlySocialProofSection() {
         <p className="mt-10 text-center">
           <a
             href="#depoimentos"
-            className="font-manrope text-sm font-semibold text-landing-navy underline-offset-4 transition hover:text-landing-orange hover:underline"
+            className="font-manrope text-sm font-semibold text-landing-navy underline-offset-4 transition duration-200 ease-out hover:text-landing-orange hover:underline"
           >
             Ver depoimentos em vídeo
           </a>

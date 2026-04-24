@@ -5,7 +5,7 @@ export function WhatIsSection() {
   return (
     <section
       aria-labelledby="what-heading"
-      className="bg-landing-surface py-24 sm:py-28 lg:py-32"
+      className="bg-landing-surface py-16 sm:py-24 lg:py-28"
     >
       <PageContainer>
         <Card className="mx-auto max-w-3xl border-landing-navy/10 py-0 shadow-xl shadow-landing-navy/10 ring-1 ring-black/5">

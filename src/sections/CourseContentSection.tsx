@@ -6,7 +6,7 @@ export function CourseContentSection() {
   return (
     <section
       aria-labelledby="course-heading"
-      className="bg-landing-navy py-24 sm:py-28 lg:py-32"
+      className="bg-landing-navy py-16 sm:py-24 lg:py-28"
     >
       <PageContainer>
         <div className="mx-auto mb-14 max-w-3xl text-center sm:mb-16">
@@ -19,12 +19,12 @@ export function CourseContentSection() {
               fluência
             </span>
           </h2>
-          <p className="mt-5 font-manrope text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-5 font-manrope text-base leading-relaxed text-white/90 sm:text-lg">
             Aulas, jogos e exercícios num lugar só — pra você treinar com foco
             e parar de ficar pulando de coisa em coisa.
           </p>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {courseFeatures.map((f) => (
             <FeatureCard
               key={f.headline}

@@ -5,6 +5,13 @@ export const LANDING_YOUTUBE = {
   heroStartSeconds: 12,
 } as const
 
+/** Checkout Eduzz — mesma URL e abertura em nova aba nos CTAs de compra. */
+export const LANDING_CHECKOUT_LINK = {
+  href: "https://sun.eduzz.com/1916097",
+  target: "_blank" as const,
+  rel: "noopener noreferrer" as const,
+} as const
+
 /** Identificação — grid 3×2 (fundo claro). */
 export const commonMistakes = [
   {
@@ -243,6 +250,54 @@ export const earlyTestimonialQuotes = [
   },
 ] as const
 
+/** Depoimentos em texto (cards com avatar) — textos alinhados aos depoimentos já usados na página. */
+export const textReviewCards = [
+  {
+    initials: "CM",
+    avatarClass: "bg-sky-700",
+    fullName: "Carla M.",
+    city: "São Paulo, SP",
+    profession: "Marketing",
+    badge: "Hoje participa das calls",
+    quote:
+      "Parei de fugir de call em inglês. Ainda erro, mas eu participo — isso mudou minha cabeça.",
+    highlight: "participo" as const,
+  },
+  {
+    initials: "RT",
+    avatarClass: "bg-rose-700",
+    fullName: "Ricardo T.",
+    city: "Belo Horizonte, MG",
+    profession: "TI",
+    badge: "Sabe exatamente o que estudar",
+    quote:
+      "O que fez diferença foi a clareza: eu sabia exatamente o que estudar. Acabou a ansiedade de ‘por onde começo’.",
+    highlight: "clareza" as const,
+  },
+  {
+    initials: "JS",
+    avatarClass: "bg-emerald-800",
+    fullName: "Juliana S.",
+    city: "Curitiba, PR",
+    profession: "Autônoma",
+    badge: "Mantém o ritmo sem desistir",
+    quote:
+      "Consigo manter 20–30 min por dia. Antes eu largava em duas semanas; agora virou hábito.",
+    highlight: "hábito" as const,
+  },
+  {
+    initials: "AD",
+    avatarClass: "bg-violet-700",
+    fullName: "Aluno do Destravar",
+    city: "Fortaleza, CE",
+    profession: "Engenheiro",
+    badge: "Parou de traduzir tudo na cabeça",
+    quote:
+      "Em poucas semanas já senti que parava de traduzir tudo na cabeça. Hoje eu falo, mesmo errando.",
+    highlight: "falo" as const,
+  },
+] as const
+
 /**
  * Depoimentos em vídeo: em `youtube` pode ser só o ID (11 caracteres) ou a
  * URL completa do YouTube — veja `toYoutubeVideoId` em `@/lib/youtube`.
@@ -252,24 +307,24 @@ export const testimonialEntries = [
     youtube: "https://www.youtube.com/watch?v=uKt3mOotdOM&t=6s",
     title: "Depoimento em vídeo 1",
     quote:
-      "“Paguei outros cursos e não saía do lugar. Aqui foi diferente: é método, não milagre.”",
+      "“Orgulho demais desse feedback que a mamãe dela postou.”",
   },
   {
     youtube: "https://www.youtube.com/watch?v=z55zQKwDQ84&t=2s",
     title: "Depoimento em vídeo 2",
     quote:
-      "“Consegui manter o ritmo. As aulas curtas salvam quem trabalha o dia todo.”",
+      "“Era pra ser apenas uma selfie, mais recebemos o primeiro feedback da semana.”",
   },
   {
     youtube: "https://www.youtube.com/watch?v=flsi0su4GgE",
     title: "Depoimento em vídeo 3",
-    quote: "“Hoje eu participo de call em inglês sem morrer de medo.”",
+    quote: "“Olhem a postura espetacular dos meus alunos que começaram apenas há duas semanas.”",
   },
   {
     youtube: "https://www.youtube.com/watch?v=wp5Ky7YjOG4",
     title: "Depoimento em vídeo 4",
     quote:
-      "“O professor fala a nossa língua: simples, firme, sem frescura.”",
+      "“Se ele me ensinou, ele ensina pra qualquer pessoa.”",
   },
 ] as const
 

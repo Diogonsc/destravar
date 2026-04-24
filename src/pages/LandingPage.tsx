@@ -16,9 +16,9 @@ import { WhyNotEnglishSection } from "@/sections/WhyNotEnglishSection"
 
 export function LandingPage() {
   return (
-    <div className="min-h-dvh font-manrope antialiased">
+    <div className="min-h-dvh overflow-x-hidden font-manrope antialiased">
       <SiteHeader />
-      <main>
+      <main className="pb-20 md:pb-24">
         <HeroSection />
         <EarlySocialProofSection />
         <CommonMistakesSection />
